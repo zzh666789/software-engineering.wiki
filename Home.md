@@ -10,7 +10,7 @@
 ### 数据流图
 ![01EC4F7057B25116515754FAD0B846AE](https://user-images.githubusercontent.com/83146733/204507033-5e7e29fb-fc63-4bbb-a921-eed6ec0cea58.png)
 ### UML类图
-![类图](https://user-images.githubusercontent.com/83146733/204705713-513c8e31-2431-4c46-9b05-6776a016a9bd.png")
+![15T~OH@GF5W 8UG`21F3J%1](https://user-images.githubusercontent.com/83146733/204705838-096b900e-b7b2-44bc-b5f0-8abd413e7391.png)
 
 ### UML用例图
 ![UML用例图](https://user-images.githubusercontent.com/83146733/193826214-3420792c-c3e4-4bbe-97f1-ac03e006be56.png)
